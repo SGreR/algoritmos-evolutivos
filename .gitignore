@@ -1,0 +1,12 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!01_crossover.py
+!02_hello_world_ag.py
+!03_politica_estoque.py
+!04_previsao_demanda_ag.py
+!05_hiperparametros_xgboost.py
+!06_selecao_de_modelos_ag.py
+!dados_vendas.py
+!seminario_ag.ipynb
